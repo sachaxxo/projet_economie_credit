@@ -1,0 +1,22 @@
+# Python / environnements locaux
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE / système
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Variables locales et secrets (ne jamais publier de clés)
+.env
+.env.*
+!.env.example

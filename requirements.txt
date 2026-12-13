@@ -3,3 +3,10 @@ numpy==2.3.5
 scikit-learn==1.8.0
 matplotlib==3.10.8
 xlrd==2.0.1
+
+# Exécution et export du notebook final
+nbformat==5.10.4
+nbclient==0.10.4
+nbconvert==7.17.1
+ipykernel==7.2.0
+threadpoolctl==3.6.0

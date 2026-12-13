@@ -18,8 +18,7 @@ from sklearn.linear_model import LogisticRegression
 from sklearn.ensemble import RandomForestClassifier
 from sklearn.metrics import (accuracy_score, precision_score, recall_score, f1_score,
  roc_auc_score, average_precision_score, confusion_matrix, PrecisionRecallDisplay)
-ROOT=Path.cwd()
-if ROOT.name!='projet_economie_credit': ROOT=ROOT/'projet_economie_credit'
+ROOT = Path(__file__).resolve().parent
 plt.rcParams.update({'figure.dpi':140,'axes.spines.top':False,'axes.spines.right':False,'font.size':10})
 source=ROOT/'data'/'default of credit card clients.xls'
 df=pd.read_excel(source,header=1).rename(columns={'default payment next month':'DEFAULT'})

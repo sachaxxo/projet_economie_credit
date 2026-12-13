@@ -1,0 +1,13 @@
+Modèle,Paramètres,AP CV,Écart-type
+Logit,"{'model__C': 0.05, 'model__class_weight': None}",0.5470522261057612,0.010969997954796083
+Logit,"{'model__C': 0.05, 'model__class_weight': 'balanced'}",0.5444830171714902,0.011071766162918472
+Logit,"{'model__C': 0.5, 'model__class_weight': None}",0.5467498217920007,0.010624513715315602
+Logit,"{'model__C': 0.5, 'model__class_weight': 'balanced'}",0.5446426353827768,0.010259385511088537
+Forêt aléatoire,"{'model__max_depth': 8, 'model__min_samples_leaf': 8}",0.5593807899035776,0.008725646608005021
+Forêt aléatoire,"{'model__max_depth': 8, 'model__min_samples_leaf': 25}",0.5564097025588,0.010020582827080054
+Forêt aléatoire,"{'model__max_depth': 14, 'model__min_samples_leaf': 8}",0.5600085338287121,0.010774780785615896
+Forêt aléatoire,"{'model__max_depth': 14, 'model__min_samples_leaf': 25}",0.5601254822051687,0.0101592873611557
+Gradient boosting,"{'model__learning_rate': 0.05, 'model__max_iter': 120, 'model__max_leaf_nodes': 7}",0.5585485965042948,0.01074397303719528
+Gradient boosting,"{'model__learning_rate': 0.05, 'model__max_iter': 120, 'model__max_leaf_nodes': 15}",0.5619107082400134,0.011303455984471779
+Gradient boosting,"{'model__learning_rate': 0.1, 'model__max_iter': 70, 'model__max_leaf_nodes': 7}",0.5573008131378541,0.012128316085943924
+Gradient boosting,"{'model__learning_rate': 0.1, 'model__max_iter': 70, 'model__max_leaf_nodes': 15}",0.5594189139165601,0.011528993361157786

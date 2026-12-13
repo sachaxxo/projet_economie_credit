@@ -1,0 +1,40 @@
+ .gitignore                                     |   22 [32m+[m
+ 01_premier_avancement.ipynb                    |  357 [31m-[m
+ 02_projet_final_credit.html                    | 9538 [32m++++++++++++++++++++++++[m
+ 02_projet_final_credit.ipynb                   | 2511 [32m+++++++[m
+ PROMPTS_ET_IA.md                               |    2 [32m+[m[31m-[m
+ Premier_point_avancement.html                  |   34 [31m-[m
+ Premier_point_avancement.md                    |   61 [31m-[m
+ README.md                                      |  102 [32m+[m[31m-[m
+ acquisition_donnees.py                         |   51 [32m+[m
+ analyse_credit.py                              |    3 [32m+[m[31m-[m
+ executer_notebook.py                           |   17 [32m+[m
+ requirements.txt                               |    7 [32m+[m
+ resultats_finaux/01_classes.png                |  Bin [31m0[m -> [32m33306[m bytes
+ resultats_finaux/02_statut.png                 |  Bin [31m0[m -> [32m52060[m bytes
+ resultats_finaux/03_retards_cumules.png        |  Bin [31m0[m -> [32m49234[m bytes
+ resultats_finaux/04_retards_mois.png           |  Bin [31m0[m -> [32m52927[m bytes
+ resultats_finaux/05_distributions.png          |  Bin [31m0[m -> [32m57630[m bytes
+ resultats_finaux/06_utilisation.png            |  Bin [31m0[m -> [32m46773[m bytes
+ resultats_finaux/07_correlations.png           |  Bin [31m0[m -> [32m79455[m bytes
+ resultats_finaux/08_cv.png                     |  Bin [31m0[m -> [32m41240[m bytes
+ resultats_finaux/09_roc_pr_validation.png      |  Bin [31m0[m -> [32m189239[m bytes
+ resultats_finaux/10_calibration.png            |  Bin [31m0[m -> [32m81495[m bytes
+ resultats_finaux/11_seuils.png                 |  Bin [31m0[m -> [32m145950[m bytes
+ resultats_finaux/12_matrices.png               |  Bin [31m0[m -> [32m50637[m bytes
+ resultats_finaux/13_cout_test.png              |  Bin [31m0[m -> [32m51217[m bytes
+ resultats_finaux/14_calibration_capture.png    |  Bin [31m0[m -> [32m113799[m bytes
+ resultats_finaux/15_importance.png             |  Bin [31m0[m -> [32m52838[m bytes
+ resultats_finaux/16_logit.png                  |  Bin [31m0[m -> [32m49973[m bytes
+ resultats_finaux/17_erreurs.png                |  Bin [31m0[m -> [32m48608[m bytes
+ resultats_finaux/18_groupes.png                |  Bin [31m0[m -> [32m50431[m bytes
+ resultats_finaux/audit_groupes.csv             |    7 [32m+[m
+ resultats_finaux/importance_permutation.csv    |   24 [32m+[m
+ resultats_finaux/recherche_hyperparametres.csv |   13 [32m+[m
+ resultats_finaux/synthese.json                 |   23 [32m+[m
+ resultats_finaux/test_discrimination.csv       |    5 [32m+[m
+ resultats_finaux/test_incertitude.csv          |    4 [32m+[m
+ resultats_finaux/test_politiques.csv           |    8 [32m+[m
+ resultats_finaux/test_profils_erreurs.csv      |    5 [32m+[m
+ resultats_finaux/validation_modeles.csv        |    6 [32m+[m
+ 39 files changed, 12315 insertions(+), 485 deletions(-)
